@@ -4,6 +4,8 @@ Panduan bikin video AI bergerak sungguhan dari HP saja — tanpa laptop, tanpa a
 
 **Jujur soal jatah gratis:** kuota semua tool ini sempit. Video panjang butuh menabung klip beberapa hari atau menggabungkan beberapa tool. Tidak ada "gratis tanpa batas" di sini, dan panduan ini tidak menjanjikan penghasilan apa pun. Semua nama dan contoh bersifat fiktif.
 
+**Video tutorial:** [Bikin Video AI Gratis dari HP — Google Flow, Firefly, Kling, PixVerse (Tanpa Laptop)](https://youtu.be/D0U-n4nRaao)
+
 ## Isi repo
 
 - [PANDUAN.md](PANDUAN.md) — ringkasan langkah, tabel jatah gratis tiap tool, dan contoh prompt yang bisa disalin.
